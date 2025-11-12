@@ -38,6 +38,7 @@ body{
 .container:hover .box{
     transform: translateY(-80px);
     transition-delay: 0.5s ;
+    
 }
 .box::before{
     position: absolute;
